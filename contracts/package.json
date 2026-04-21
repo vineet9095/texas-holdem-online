@@ -1,0 +1,14 @@
+{
+  "name": "texas-holdem-online-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Solidity sample (MockLedger) with Hardhat tests. Local toolchain only.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
